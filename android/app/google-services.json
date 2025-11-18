@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "651446210895",
+    "project_id": "makana-b6ac0",
+    "storage_bucket": "makana-b6ac0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651446210895:android:eff325432b1b4b0902753a",
+        "android_client_info": {
+          "package_name": "com.aait.makanaCustomer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDklcqY9x5c2fnrFtzzyB92FhrbDMOq14g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651446210895:android:82add88454d80b5c02753a",
+        "android_client_info": {
+          "package_name": "com.aait.makanahprovider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDklcqY9x5c2fnrFtzzyB92FhrbDMOq14g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

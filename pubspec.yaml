@@ -1,0 +1,104 @@
+name: makanah
+description: A new Flutter project.
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+2
+
+environment:
+  # Lowered to be compatible with Flutter 3.35.6's Dart runtime.
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # ------------------------------  NETWORK  ------------------------------
+  dio: ^5.3.4
+  internet_connection_checker: ^1.0.0+1
+  #------------------------------ LOCAL DATABASE ------------------------------
+  shared_preferences: ^2.2.2
+  # -------------------------------- FIREBASE & FCM ---------------------------------
+  firebase_messaging: ^16.0.4
+  firebase_core: ^4.2.1
+  flutter_local_notifications: ^19.5.0
+  #------------------------------ STATE MANAGEMENT ------------------------------
+  bloc: ^9.1.0
+  flutter_bloc: ^9.1.1
+  url_launcher: ^6.2.1
+  equatable: ^2.0.5
+  #----------------------------- JSON FILE -------------------------------------------
+  #  json_serializable: ^6.1.4
+  #  json_annotation: ^4.4.0
+  #----------------------------- LOADING STATES -------------------------------------------
+  flutter_easyloading: ^3.0.5
+  shimmer: ^3.0.0
+  #------------------------------ UTILS -----------------------------------------------
+
+  flutter_html: ^3.0.0-beta.2
+  pin_code_fields: ^8.0.1
+  image_picker: ^1.0.4
+  flutter_screenutil: ^5.9.0
+  cached_network_image: ^3.3.0
+  #  flutter_spinkit: ^5.1.0
+  lottie: ^2.7.0
+  fluttertoast: ^9.0.0 
+  photo_view: ^0.14.0
+  carousel_slider: ^5.1.1
+  flutter_keyboard_visibility_temp_fork: ^0.1.5
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  image: ^3.1.0
+  # image_gallery_saver:
+  #    path: packages/image_gallery_saver
+  flutter_downloader: ^1.11.6
+  permission_handler: ^11.0.1
+  path_provider: ^2.1.2
+  # open_file: ^3.3.2
+  open_filex: ^4.7.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/appIcon.png"
+  remove_alpha_ios: true
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.1.7
+  flutter_lints: ^6.0.0
+
+dependency_overrides:
+  url_launcher_ios: ^6.3.1
+  
+flutter:
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/icons/
+    - assets/logo/
+    - assets/fonts/
+    - assets/victor/
+    - assets/lottie/
+    - assets/lang/
+
+  fonts:
+    - family: URW
+      fonts:
+        - asset: assets/fonts/URW/Black.ttf
+          weight: 900
+        - asset: assets/fonts/URW/Bold.ttf
+          weight: 700
+        - asset: assets/fonts/URW/Light.ttf
+          weight: 300
+        - asset: assets/fonts/URW/Medium.ttf
+          weight: 500
+        - asset: assets/fonts/URW/Regular.ttf
+          weight: 400
+        - asset: assets/fonts/URW/Thin.ttf
+          weight: 100
+        - asset: assets/fonts/URW/XLight.ttf
+          weight: 200
